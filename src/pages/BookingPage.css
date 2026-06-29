@@ -1,0 +1,145 @@
+.booking-page__banner {
+  background-color: var(--color-primary-yellow);
+  padding-block: var(--space-sm);
+}
+
+.booking-page__banner-text {
+  font-size: var(--text-small);
+  font-weight: 700;
+  color: var(--color-text-on-yellow);
+  text-align: center;
+  letter-spacing: 0.02em;
+}
+
+/* Layout principal */
+.booking-page__section {
+  padding-block: var(--space-3xl);
+  min-height: calc(100vh - var(--nav-height) - 44px);
+}
+
+.booking-page__inner {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: var(--space-3xl);
+  align-items: start;
+}
+
+.booking-page__title {
+  color: var(--color-primary-green);
+  line-height: 1;
+  margin-bottom: var(--space-xs);
+}
+
+.booking-page__subtitle {
+  color: var(--color-secondary-orange);
+  line-height: 1;
+  margin-bottom: var(--space-lg);
+}
+
+.booking-page__description {
+  font-size: 1rem;
+  color: var(--color-text-muted);
+  line-height: 1.7;
+  margin-bottom: var(--space-xl);
+  max-width: 36ch;
+}
+
+.booking-page__perks {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-xl);
+}
+
+.booking-page__perk {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  font-size: var(--text-small);
+  color: var(--color-text-muted);
+  font-weight: 500;
+}
+
+.booking-page__perk-icon {
+  width: 22px;
+  height: 22px;
+  background-color: var(--color-primary-green);
+  color: var(--color-primary-yellow);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.7rem;
+  font-weight: 900;
+  flex-shrink: 0;
+}
+
+.booking-page__hours {
+  background: var(--color-bg-alt);
+  border-radius: var(--radius-md);
+  padding: var(--space-md) var(--space-lg);
+  border-left: 3px solid var(--color-primary-yellow);
+}
+
+.booking-page__hours-title {
+  font-size: var(--text-small);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-primary-green);
+  margin-bottom: var(--space-sm);
+}
+
+.booking-page__hours-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.booking-page__hours-list > div {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-md);
+}
+
+.booking-page__hours-list dt {
+  font-size: var(--text-small);
+  color: var(--color-text-muted);
+}
+
+.booking-page__hours-list dd {
+  font-size: var(--text-small);
+  font-weight: 700;
+  color: var(--color-highlight-dark);
+}
+
+.booking-page__form-wrapper {
+  position: sticky;
+  top: calc(var(--nav-height) + var(--space-lg));
+}
+
+@media (max-width: 900px) {
+  .booking-page__inner {
+    grid-template-columns: 1fr;
+    gap: var(--space-xl);
+  }
+
+  .booking-page__form-wrapper {
+    position: static;
+  }
+
+  .booking-page__title,
+  .booking-page__subtitle,
+  .booking-page__description {
+    text-align: center;
+  }
+
+  .booking-page__description {
+    max-width: 100%;
+    margin-inline: auto;
+  }
+
+  .booking-page__perks {
+    align-items: center;
+  }
+}

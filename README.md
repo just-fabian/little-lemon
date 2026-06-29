@@ -1,16 +1,36 @@
-# React + Vite
+# Little Lemon — Restaurant Booking App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Capstone project for the Meta Front-End Developer Certificate.
 
-Currently, two official plugins are available:
+## Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- React 18 + Vite
+- React Router DOM v6
+- Vitest + React Testing Library
 
-## React Compiler
+## Setup
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+npm install
+npm run dev
+```
 
-## Expanding the ESLint configuration
+## Running Tests
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm test
+```
+
+## Routes
+
+- `/` → Home page
+- `/booking` → Table booking
+- `/confirmation` → Booking confirmation
+
+## Features
+
+- Fully validated booking form
+- Accessibility support (ARIA labels, roles, live regions)
+- Unit tests with Vitest + React Testing Library
+- Responsive design
+- Integration with the course's mock API

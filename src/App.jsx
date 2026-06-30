@@ -1,11 +1,10 @@
-import { BrowserRouter, Routes, Route } from "react-router-dom";
-import Header from "./components/Header";
-import Footer from "./components/Footer";
-import HomePage from "./pages/HomePage";
-import BookingPage from "./pages/BookingPage";
-import ConfirmationPage from "./pages/ConfirmationPage";
-import NotFoundPage from "./pages/NotFoundPage";
-import "./index.css";
+import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import Header from './components/Header'
+import Footer from './components/Footer'
+import HomePage from './pages/HomePage'
+import BookingPage from './pages/BookingPage'
+import ConfirmationPage from './pages/ConfirmationPage'
+import NotFoundPage from './pages/NotFoundPage'
 
 function App() {
   return (
@@ -27,7 +26,7 @@ function App() {
 
       <Footer />
     </BrowserRouter>
-  );
+  )
 }
 
-export default App;
+export default App

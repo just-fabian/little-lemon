@@ -1,3 +1,8 @@
+/* =============================================
+   BOOKING PAGE
+   ============================================= */
+
+/* Banner */
 .booking-page__banner {
   background-color: var(--color-primary-yellow);
   padding-block: var(--space-sm);
@@ -24,6 +29,7 @@
   align-items: start;
 }
 
+/* ---- Columna izquierda ---- */
 .booking-page__title {
   color: var(--color-primary-green);
   line-height: 1;
@@ -44,6 +50,7 @@
   max-width: 36ch;
 }
 
+/* Perks list */
 .booking-page__perks {
   display: flex;
   flex-direction: column;
@@ -74,6 +81,7 @@
   flex-shrink: 0;
 }
 
+/* Horarios */
 .booking-page__hours {
   background: var(--color-bg-alt);
   border-radius: var(--radius-md);
@@ -113,11 +121,15 @@
   color: var(--color-highlight-dark);
 }
 
+/* ---- Columna derecha: wrapper del form ---- */
 .booking-page__form-wrapper {
   position: sticky;
   top: calc(var(--nav-height) + var(--space-lg));
 }
 
+/* =============================================
+   RESPONSIVE
+   ============================================= */
 @media (max-width: 900px) {
   .booking-page__inner {
     grid-template-columns: 1fr;

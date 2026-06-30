@@ -5,17 +5,7 @@
  * fetchAPI y submitAPI son las funciones requeridas por el capstone.
  */
 
-const ALL_SLOTS = [
-  "17:00",
-  "18:00",
-  "18:30",
-  "19:00",
-  "19:30",
-  "20:00",
-  "20:30",
-  "21:00",
-  "22:00",
-];
+const ALL_SLOTS = ['17:00', '18:00', '18:30', '19:00', '19:30', '20:00', '20:30', '21:00', '22:00']
 
 /**
  * fetchAPI
@@ -27,14 +17,14 @@ const ALL_SLOTS = [
  * @returns {string[]} - Array de horarios disponibles en formato HH:MM
  */
 export const fetchAPI = (date) => {
-  if (!date) return [];
+  if (!date) return []
 
-  const d = new Date(date);
-  const seed = d.getDate() + d.getMonth() * 31;
+  const d    = new Date(date)
+  const seed = d.getDate() + d.getMonth() * 31
 
   // Filtrar slots usando el seed para consistencia
-  return ALL_SLOTS.filter((_, index) => (seed + index * 3) % 3 !== 0);
-};
+  return ALL_SLOTS.filter((_, index) => (seed + index * 3) % 3 !== 0)
+}
 
 /**
  * submitAPI
@@ -50,6 +40,7 @@ export const fetchAPI = (date) => {
  * @returns {boolean} - true si la reserva fue exitosa
  */
 export const submitAPI = (formData) => {
-  console.info("[Little Lemon] Booking submitted:", formData);
-  return true;
-};
+  // Simula éxito siempre en el entorno del curso
+  console.info('[Little Lemon] Booking submitted:', formData)
+  return true
+}

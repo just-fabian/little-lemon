@@ -33,9 +33,7 @@
   overflow: hidden;
   display: flex;
   flex-direction: column;
-  transition:
-    transform var(--transition-base),
-    box-shadow var(--transition-base);
+  transition: transform var(--transition-base), box-shadow var(--transition-base);
 }
 
 .special-card:hover {
@@ -47,11 +45,7 @@
 .special-card__image {
   position: relative;
   height: 200px;
-  background: linear-gradient(
-    135deg,
-    var(--color-secondary-peach),
-    var(--color-secondary-orange)
-  );
+  background: linear-gradient(135deg, var(--color-secondary-peach), var(--color-secondary-orange));
   display: flex;
   align-items: center;
   justify-content: center;
@@ -122,9 +116,7 @@
   padding-top: var(--space-sm);
   border-top: 1px solid var(--color-border);
   margin-top: auto;
-  transition:
-    color var(--transition-fast),
-    gap var(--transition-fast);
+  transition: color var(--transition-fast), gap var(--transition-fast);
 }
 
 .special-card__order:hover {

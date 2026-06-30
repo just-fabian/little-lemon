@@ -8,12 +8,14 @@
   margin-bottom: var(--space-2xl);
 }
 
+/* Grid de 4 columnas */
 .testimonials__grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: var(--space-lg);
 }
 
+/* ---- Card ---- */
 .testimonial-card {
   background: var(--color-bg);
   border-radius: var(--radius-lg);
@@ -23,9 +25,7 @@
   flex-direction: column;
   gap: var(--space-md);
   border: 1px solid var(--color-border);
-  transition:
-    box-shadow var(--transition-base),
-    transform var(--transition-base);
+  transition: box-shadow var(--transition-base), transform var(--transition-base);
 }
 
 .testimonial-card:hover {
@@ -33,6 +33,7 @@
   transform: translateY(-2px);
 }
 
+/* ---- Estrellas ---- */
 .star-rating {
   display: flex;
   gap: 2px;
@@ -51,6 +52,7 @@
   color: var(--color-border);
 }
 
+/* ---- Cita ---- */
 .testimonial-card__quote {
   flex: 1;
 }
@@ -62,6 +64,7 @@
   font-style: italic;
 }
 
+/* ---- Autor ---- */
 .testimonial-card__author {
   display: flex;
   align-items: center;
@@ -90,6 +93,9 @@
   font-style: normal;
 }
 
+/* =============================================
+   RESPONSIVE
+   ============================================= */
 @media (max-width: 1024px) {
   .testimonials__grid {
     grid-template-columns: repeat(2, 1fr);

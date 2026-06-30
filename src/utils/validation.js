@@ -14,62 +14,57 @@
  * @returns {Object} errors - Mapa campo → mensaje de error
  */
 export const validateBookingForm = (values) => {
-  const errors = {};
+  const errors = {}
 
   /* ---- Fecha ---- */
-  if (!values.date || values.date.trim() === "") {
-    errors.date = "La fecha es requerida";
+  if (!values.date || values.date.trim() === '') {
+    errors.date = 'La fecha es requerida'
   } else {
-    const selected = new Date(values.date + "T00:00:00");
-    const today = new Date();
-    today.setHours(0, 0, 0, 0);
+    const selected = new Date(values.date + 'T00:00:00')
+    const today    = new Date()
+    today.setHours(0, 0, 0, 0)
 
     if (isNaN(selected.getTime())) {
-      errors.date = "La fecha ingresada no es válida";
+      errors.date = 'La fecha ingresada no es válida'
     } else if (selected < today) {
-      errors.date = "La fecha debe ser hoy o posterior";
+      errors.date = 'La fecha debe ser hoy o posterior'
     }
   }
 
   /* ---- Horario ---- */
-  if (!values.time || values.time.trim() === "") {
-    errors.time = "El horario es requerido";
+  if (!values.time || values.time.trim() === '') {
+    errors.time = 'El horario es requerido'
   }
 
   /* ---- Comensales ---- */
-  const guests = Number(values.guests);
-  if (
-    values.guests === "" ||
-    values.guests === null ||
-    values.guests === undefined
-  ) {
-    errors.guests = "El número de comensales es requerido";
+  const guests = Number(values.guests)
+  if (values.guests === '' || values.guests === null || values.guests === undefined) {
+    errors.guests = 'El número de comensales es requerido'
   } else if (isNaN(guests)) {
-    errors.guests = "Ingresa un número válido";
+    errors.guests = 'Ingresa un número válido'
   } else if (!Number.isInteger(guests)) {
-    errors.guests = "Debe ser un número entero";
+    errors.guests = 'Debe ser un número entero'
   } else if (guests < 1) {
-    errors.guests = "Mínimo 1 comensal";
+    errors.guests = 'Mínimo 1 comensal'
   } else if (guests > 10) {
-    errors.guests =
-      "Máximo 10 comensales por reserva. Para grupos más grandes llámanos.";
+    errors.guests = 'Máximo 10 comensales por reserva. Para grupos más grandes llámanos.'
   }
 
   /* ---- Ocasión ---- */
-  const validOccasions = ["birthday", "anniversary", "business", "other"];
-  if (!values.occasion || values.occasion.trim() === "") {
-    errors.occasion = "Selecciona una ocasión";
+  const validOccasions = ['birthday', 'anniversary', 'business', 'other']
+  if (!values.occasion || values.occasion.trim() === '') {
+    errors.occasion = 'Selecciona una ocasión'
   } else if (!validOccasions.includes(values.occasion)) {
-    errors.occasion = "Ocasión no válida";
+    errors.occasion = 'Ocasión no válida'
   }
 
   /* ---- Peticiones especiales (opcional pero con límite) ---- */
   if (values.specialRequests && values.specialRequests.length > 300) {
-    errors.specialRequests = "Máximo 300 caracteres permitidos";
+    errors.specialRequests = 'Máximo 300 caracteres permitidos'
   }
 
-  return errors;
-};
+  return errors
+}
 
 /**
  * isFormValid
@@ -80,5 +75,5 @@ export const validateBookingForm = (values) => {
  * @returns {boolean}
  */
 export const isFormValid = (values) => {
-  return Object.keys(validateBookingForm(values)).length === 0;
-};
+  return Object.keys(validateBookingForm(values)).length === 0
+}

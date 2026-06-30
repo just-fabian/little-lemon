@@ -1,36 +1,36 @@
-import { Link } from "react-router-dom";
-import "./Specials.css";
+import { Link } from 'react-router-dom'
+import './Specials.css'
 
 /* Datos de los platos especiales del restaurante */
 const specials = [
   {
     id: 1,
-    name: "Greek Salad",
-    price: "$12.99",
+    name: 'Greek Salad',
+    price: '$12.99',
     description:
-      "La clásica ensalada griega de pepino fresco, pimientos, aceitunas Kalamata, tomates cherry y queso feta, con nuestro aderezo mediterráneo de limón y orégano.",
-    emoji: "🥗",
-    category: "Entrada",
+      'La clásica ensalada griega de pepino fresco, pimientos, aceitunas Kalamata, tomates cherry y queso feta, con nuestro aderezo mediterráneo de limón y orégano.',
+    emoji: '🥗',
+    category: 'Entrada',
   },
   {
     id: 2,
-    name: "Bruschetta",
-    price: "$5.99",
+    name: 'Bruschetta',
+    price: '$5.99',
     description:
-      "Pan artesanal tostado con tomate fresco, ajo y albahaca. Regado con aceite de oliva extra virgen importado directamente de Grecia.",
-    emoji: "🍞",
-    category: "Aperitivo",
+      'Pan artesanal tostado con tomate fresco, ajo y albahaca. Regado con aceite de oliva extra virgen importado directamente de Grecia.',
+    emoji: '🍞',
+    category: 'Aperitivo',
   },
   {
     id: 3,
-    name: "Lemon Dessert",
-    price: "$5.00",
+    name: 'Lemon Dessert',
+    price: '$5.00',
     description:
-      "Postre de limón hecho a mano siguiendo la receta de la abuela. Cremoso, refrescante, con la acidez perfecta para cerrar una comida mediterránea.",
-    emoji: "🍋",
-    category: "Postre",
+      'Postre de limón hecho a mano siguiendo la receta de la abuela. Cremoso, refrescante, con la acidez perfecta para cerrar una comida mediterránea.',
+    emoji: '🍋',
+    category: 'Postre',
   },
-];
+]
 
 function SpecialCard({ name, price, description, emoji, category }) {
   return (
@@ -62,13 +62,14 @@ function SpecialCard({ name, price, description, emoji, category }) {
         </Link>
       </div>
     </article>
-  );
+  )
 }
 
 function Specials() {
   return (
     <section className="specials" aria-labelledby="specials-title">
       <div className="container">
+
         <div className="specials__header">
           <h2 id="specials-title" className="section-title">
             Especiales de esta semana
@@ -93,9 +94,10 @@ function Specials() {
             </li>
           ))}
         </ul>
+
       </div>
     </section>
-  );
+  )
 }
 
-export default Specials;
+export default Specials
